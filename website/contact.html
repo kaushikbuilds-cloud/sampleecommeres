@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Indigo Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: { extend: {
+              "colors": { "primary": "#1f108e", "on-primary": "#ffffff", "secondary": "#006e2d", "on-background": "#111c2d", "on-surface": "#111c2d", "on-surface-variant": "#464553", "surface": "#f9f9ff", "surface-container-lowest": "#ffffff", "surface-container-low": "#f0f3ff", "outline-variant": "#c8c4d5", "background": "#f9f9ff", "error": "#ba1a1a" },
+              "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+              "spacing": { "xl": "32px", "md": "16px", "lg": "24px", "sm": "8px", "xs": "4px" },
+              "fontFamily": { "button-text": ["Inter"], "headline-md": ["Inter"], "body-md": ["Inter"], "display-lg": ["Inter"], "display-lg-mobile": ["Inter"], "body-lg": ["Inter"] },
+              "fontSize": {
+                "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "display-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+          } }
+        }
+      </script>
+<style>
+  body { background-color: #F8FAFC; }
+  .form-input-minimal { width: 100%; background: #fff; border: 1px solid #c8c4d5; border-radius: 8px; padding: 12px; outline: none; }
+  .form-input-minimal:focus { border-color: #1f108e; box-shadow: 0 0 0 1px #1f108e; }
+</style>
+</head>
+<body class="font-body-md text-on-background min-h-screen flex flex-col pt-[72px]">
+<header class="bg-surface border-b border-outline-variant shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center px-4 md:px-8 py-4 w-full max-w-7xl mx-auto">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg font-bold text-primary" href="index.html">INDIGO RELIABILITY</a>
+<nav class="hidden md:flex gap-6">
+<a class="text-on-surface-variant font-body-lg text-body-lg hover:text-primary transition-colors duration-200" href="shop.html">Shop All</a>
+<a class="text-on-surface-variant font-body-lg text-body-lg hover:text-primary transition-colors duration-200" href="about.html">About</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-lg text-body-lg" href="contact.html">Contact</a>
+</nav>
+<a href="cart.html" class="bg-primary text-on-primary flex items-center justify-center p-2 rounded-full shadow-sm"><span class="material-symbols-outlined">shopping_bag</span></a>
+</div>
+</header>
+<main class="flex-grow w-full max-w-4xl mx-auto px-4 md:px-8 py-xl">
+<nav class="flex items-center text-[12px] text-on-surface-variant mb-6">
+<a class="hover:text-primary" href="index.html">Home</a><span class="mx-2 material-symbols-outlined text-[14px]">chevron_right</span><span>Contact</span>
+</nav>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-2">Contact Support</h1>
+<p class="text-on-surface-variant mb-xl">Questions about an order, sizing, or returns? Reach out — we typically respond within one business day.</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-xl">
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-6">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">mail</span>
+<h3 class="font-button-text text-[14px] mb-1">Email</h3>
+<p class="text-[13px] text-on-surface-variant">support@indigoreliability.example</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-6">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">call</span>
+<h3 class="font-button-text text-[14px] mb-1">Phone</h3>
+<p class="text-[13px] text-on-surface-variant">1-800-555-0142, Mon–Fri 9am–6pm</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-6">
+<span class="material-symbols-outlined text-primary text-2xl mb-2">assignment_return</span>
+<h3 class="font-button-text text-[14px] mb-1">Returns</h3>
+<p class="text-[13px] text-on-surface-variant">30-day hassle-free returns on all orders.</p>
+</div>
+</div>
+<form id="contact-form" class="bg-surface-container-lowest border border-outline-variant/40 rounded-lg p-6 md:p-8 flex flex-col gap-4" onsubmit="return false;">
+<div>
+<label class="block mb-1 text-[12px] text-on-surface-variant" for="c-name">Name</label>
+<input class="form-input-minimal" id="c-name" required="" type="text"/>
+</div>
+<div>
+<label class="block mb-1 text-[12px] text-on-surface-variant" for="c-email">Email</label>
+<input class="form-input-minimal" id="c-email" required="" type="email"/>
+</div>
+<div>
+<label class="block mb-1 text-[12px] text-on-surface-variant" for="c-message">Message</label>
+<textarea class="form-input-minimal" id="c-message" required="" rows="4"></textarea>
+</div>
+<button id="contact-submit" type="button" class="bg-primary text-on-primary font-button-text text-[14px] py-3 rounded-lg hover:opacity-90 transition-opacity self-start px-8">Send Message</button>
+<p id="contact-success" class="hidden text-secondary text-[13px]">Thanks — your message has been recorded. We'll be in touch soon.</p>
+</form>
+</main>
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-4 md:px-8 py-12 w-full max-w-7xl mx-auto">
+<div class="col-span-1 flex flex-col items-start">
+<span class="font-headline-md text-[16px] font-black text-primary mb-4">INDIGO RELIABILITY</span>
+<p class="text-[13px] text-on-surface-variant opacity-80">© 2026 Indigo Reliability.</p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-x-8 gap-y-4 md:justify-end items-center">
+<a class="text-[13px] text-on-surface-variant hover:underline hover:text-primary" href="about.html">About</a>
+<a class="text-[13px] text-on-surface-variant hover:underline hover:text-primary" href="shop.html">Shop All</a>
+<a class="text-[12px] text-on-surface-variant/60 hover:underline hover:text-primary" href="admin.html">Merchant Login</a>
+</div>
+</div>
+</footer>
+<script src="assets/cart.js"></script>
+<script>
+  document.getElementById("contact-submit").addEventListener("click", function () {
+    var name = document.getElementById("c-name").value.trim();
+    var email = document.getElementById("c-email").value.trim();
+    var msg = document.getElementById("c-message").value.trim();
+    if (!name || !email || !msg || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      alert("Please fill in your name, a valid email, and a message.");
+      return;
+    }
+    document.getElementById("contact-form").reset();
+    document.getElementById("contact-success").classList.remove("hidden");
+  });
+</script>
+</body></html>

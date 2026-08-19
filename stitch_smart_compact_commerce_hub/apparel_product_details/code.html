@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ShopTrack - Product Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9ff",
+                        "outline": "#777584",
+                        "surface-tint": "#544fc0",
+                        "surface-container-high": "#dee8ff",
+                        "on-background": "#111c2d",
+                        "surface-container": "#e7eeff",
+                        "secondary": "#006e2d",
+                        "on-surface-variant": "#464553",
+                        "tertiary": "#422700",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#f49d09",
+                        "on-surface": "#111c2d",
+                        "secondary-fixed-dim": "#62df7d",
+                        "on-secondary-fixed": "#002109",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "primary": "#1f108e",
+                        "on-primary-container": "#a9a7ff",
+                        "outline-variant": "#c8c4d5",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#603b00",
+                        "on-secondary-container": "#007230",
+                        "surface-bright": "#f9f9ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-secondary-fixed-variant": "#005320",
+                        "on-primary-fixed": "#0f0069",
+                        "inverse-surface": "#263143",
+                        "surface-dim": "#cfdaf2",
+                        "primary-container": "#3730a3",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#d8e3fb",
+                        "on-tertiary-fixed": "#2a1700",
+                        "surface-container-low": "#f0f3ff",
+                        "surface": "#f9f9ff",
+                        "inverse-on-surface": "#ecf1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#c3c0ff",
+                        "on-primary-fixed-variant": "#3b35a7",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffddb8",
+                        "secondary-fixed": "#7ffc97",
+                        "secondary-container": "#7cf994",
+                        "primary-fixed": "#e2dfff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "gutter": "16px",
+                        "xl": "32px",
+                        "sm": "8px",
+                        "lg": "24px",
+                        "base": "4px",
+                        "margin-mobile": "16px",
+                        "md": "16px",
+                        "xs": "4px"
+                    },
+                    fontFamily: {
+                        "display-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "button-text": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "display-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "display-lg-mobile": ["28px", { lineHeight: "34px", fontWeight: "700" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "500" }],
+                        "body-lg": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "button-text": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+                        "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }],
+                        "body-md": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "display-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-lg antialiased pb-24">
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile py-sm bg-surface shadow-sm docked full-width top-0">
+<button class="text-on-surface hover:bg-surface-container-high transition-colors active:scale-95 duration-150 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-primary font-headline-sm text-headline-sm-mobile">ShopTrack</h1>
+<button class="text-on-surface hover:bg-surface-container-high transition-colors active:scale-95 duration-150 p-2 rounded-full flex items-center justify-center relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+</header>
+<main class="pt-[64px] pb-lg">
+<section class="w-full bg-surface">
+<div class="w-full aspect-[3/4] bg-cover bg-center bg-surface-container-low" data-alt="High-quality professional fashion photography of a person wearing a minimal, modern linen oversized shirt in a neutral studio setting, soft lighting, clean aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADHo3WachoN6g1nts6UzGI7IdYgRjhm6oVWu2_xvfa-PH3LCwfuNpIS78smfw3gCyRD2p0s-IGSVv48By9j2Vi6x67jJDCnFpfsCgsH2XG5ld0eAvRyNRPPuSvytlrz58N1-81MA4e5VENqde6pVuchW5XPWcBSxG1t0SPSxv6xoyAulp2iSlRF2KH1yL5WWP49UXsYH24vApsOnYh7-O3xd0XXK3aFBW5GcEPbBqQuzz8lErPFXUf')"></div>
+</section>
+<section class="px-margin-mobile pt-lg pb-sm">
+<div class="flex justify-between items-start mb-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Essential Linen Shirt</h2>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                        4.9 (1,284 reviews)
+                    </p>
+</div>
+</div>
+<div class="mt-sm mb-lg">
+<span class="font-display-lg text-display-lg text-primary">$85.00</span>
+</div>
+<div class="mb-lg">
+<h3 class="font-button-text text-button-text text-on-surface mb-sm">Size</h3>
+<div class="flex gap-sm">
+<button class="w-12 h-12 rounded-lg bg-surface border-2 border-primary text-primary font-button-text flex items-center justify-center transition-all">S</button>
+<button class="w-12 h-12 rounded-lg bg-surface border border-outline-variant hover:border-outline text-on-surface font-button-text flex items-center justify-center transition-all">M</button>
+<button class="w-12 h-12 rounded-lg bg-surface border border-outline-variant hover:border-outline text-on-surface font-button-text flex items-center justify-center transition-all">L</button>
+<button class="w-12 h-12 rounded-lg bg-surface border border-outline-variant hover:border-outline text-on-surface font-button-text flex items-center justify-center transition-all">XL</button>
+</div>
+</div>
+<div class="mb-lg">
+<h3 class="font-button-text text-button-text text-on-surface mb-sm">Color: Sand</h3>
+<div class="flex gap-sm">
+<button class="w-10 h-10 rounded-full bg-[#d9c5b2] ring-2 ring-primary ring-offset-2 transition-all"></button>
+<button class="w-10 h-10 rounded-full bg-[#ffffff] border border-outline-variant hover:ring-2 hover:ring-outline transition-all"></button>
+<button class="w-10 h-10 rounded-full bg-[#1a237e] border border-outline-variant hover:ring-2 hover:ring-outline transition-all"></button>
+</div>
+</div>
+<div class="mb-lg">
+<h3 class="font-button-text text-button-text text-on-surface mb-sm">Description</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant text-opacity-90 leading-relaxed">
+                    Crafted from 100% organic linen, this oversized shirt offers a breathable, relaxed fit perfect for seasonal layering.
+                </p>
+</div>
+</section>
+<hr class="border-t border-surface-container-high my-sm"/>
+<section class="pt-lg pb-xl">
+<div class="px-margin-mobile flex justify-between items-center mb-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">People also bought</h3>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-md px-margin-mobile snap-x">
+<div class="min-w-[140px] snap-start">
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-surface-container-high mb-sm">
+<div class="w-full aspect-square bg-cover bg-center bg-surface-container-lowest" data-alt="A minimalist wireless charging coaster designed in a sleek slate gray finish, resting on a clean white surface. Soft, high-key studio lighting emphasizes its smooth texture and precise circular geometry. The aesthetic is modern corporate, clean, and highly professional, fitting for a premium tech accessory catalog." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3_k7spYdATGgssIKu_GWJzZRLJrBI_vWI3iM6iiebHw9ehw-6Jghrl914LuaH-22A3SbJzgzY3PuK_E4RFfMsYh4U4M6EpiygwiD2SHVxRzzrtd9SpjY5KoNwJ2W2ma_21Uq8XcU3lvqxyd6xWN893Lqi2Wm4c8tIoE2yBb7HRUCaEN46Un62f3cn7_tBW97OlJsdQ3SPYan-h7i8OqQ03QTUu5bzSeprK4lnBNysV_MsDp3M7CRi')"></div>
+</div>
+<h4 class="font-button-text text-button-text text-on-surface truncate">Tailored Trouser</h4>
+<p class="font-label-md text-label-md text-primary mt-xs">$39.00</p>
+</div>
+<div class="min-w-[140px] snap-start">
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-surface-container-high mb-sm">
+<div class="w-full aspect-square bg-cover bg-center bg-surface-container-lowest" data-alt="A precision-engineered, matte black travel lid for a smart mug, photographed against an isolated, pure white background. The image uses sharp, clinical lighting to highlight the structural integrity and seamless design of the silicone seals. The visual style communicates trust, clarity, and modern industrial design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDf57GoNG1eOj9oIjrOoA1gZpKlCZBac4Jn3PDj0LJmBt5896NUbw7dUSqVc7husfaV4oZt6uw58DSnrfTwvvzIK5-eT_pkP6wl1UNgLUfP-H3cxTzlPyDmvHXxq-tpXNBGGYr73hZ2U2uM34YBUOY06VPZM_CAZF7N8yF_OkB3ysFHzOgZgnGjbe8bF1FLE2eyaA5E72I_Yp1rv7ysVSBKM0KsxsxI03qa07rLLhKrB7VMGoLXqUS7')"></div>
+</div>
+<h4 class="font-button-text text-button-text text-on-surface truncate">Premium Cotton Tee</h4>
+<p class="font-label-md text-label-md text-primary mt-xs">$15.00</p>
+</div>
+<div class="min-w-[140px] snap-start">
+<div class="bg-surface rounded-xl overflow-hidden shadow-sm border border-surface-container-high mb-sm">
+<div class="w-full aspect-square bg-cover bg-center bg-surface-container-lowest" data-alt="A premium set of stainless steel cleaning brushes specifically designed for smart mugs, displayed neatly on a light gray background. The lighting is crisp and even, highlighting the meticulous metallic finish and the soft, durable bristles. The composition is highly structured, reinforcing a sense of reliable maintenance and modern product design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDiQbSwR2l-NCiUVhOv-L48bvUoi5sAW_KpZZW3vfgYFBbgX4nQTWOb9C57aSVJ4MeqFPaxUVZBxAx5OvLDpJiA4z-UByt9SxemWfpVmm5VLglGINE8iGGxVf8A_dmEVYHPlOCVaQERGQY2HzqizSODe3Xr_DAXqOvNn_KYb7sxmNcxuORBy_6bDxFu2LAIP7DoOE2f9XzmxPwUJNZ4A_16k5Ur2g9GqUlwSzpTPh-Jw0DhAgeBZIWm')"></div>
+</div>
+<h4 class="font-button-text text-button-text text-on-surface truncate">Minimalist Tote</h4>
+<p class="font-label-md text-label-md text-primary mt-xs">$24.00</p>
+</div>
+</div>
+</section>
+</main>
+<div class="fixed bottom-0 left-0 w-full bg-surface shadow-[0_-10px_15px_-3px_rgba(30,41,59,0.05)] px-margin-mobile py-4 z-40 border-t border-surface-container-lowest">
+<button class="w-full bg-secondary text-on-secondary font-button-text text-button-text py-4 rounded-full flex items-center justify-center gap-2 hover:opacity-90 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+            Add to Cart
+        </button>
+</div>
+</body></html>

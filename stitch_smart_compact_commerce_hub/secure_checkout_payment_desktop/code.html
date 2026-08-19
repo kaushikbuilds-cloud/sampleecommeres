@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUXE - Secure Checkout</title>
+<!-- Google Fonts: Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#c3c0ff",
+                        "inverse-surface": "#263143",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#62df7d",
+                        "surface-tint": "#544fc0",
+                        "surface-container-high": "#dee8ff",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#c3c0ff",
+                        "primary-fixed": "#e2dfff",
+                        "tertiary": "#422700",
+                        "background": "#f9f9ff",
+                        "surface-variant": "#d8e3fb",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#ecf1ff",
+                        "primary": "#1f108e",
+                        "secondary-fixed": "#7ffc97",
+                        "primary-container": "#3730a3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#d8e3fb",
+                        "on-tertiary-container": "#f49d09",
+                        "surface-dim": "#cfdaf2",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "tertiary-container": "#603b00",
+                        "on-tertiary-fixed": "#2a1700",
+                        "outline-variant": "#c8c4d5",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#111c2d",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9ff",
+                        "secondary-container": "#7cf994",
+                        "on-secondary-container": "#007230",
+                        "on-secondary-fixed": "#002109",
+                        "on-primary-fixed-variant": "#3b35a7",
+                        "surface-bright": "#f9f9ff",
+                        "secondary": "#006e2d",
+                        "surface-container": "#e7eeff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#464553",
+                        "outline": "#777584",
+                        "on-background": "#111c2d",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-primary-fixed": "#0f0069",
+                        "on-primary-container": "#a9a7ff",
+                        "on-secondary-fixed-variant": "#005320",
+                        "surface-container-low": "#f0f3ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "gutter": "16px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "button-text": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "700" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Custom Input Styles to match Design System */
+        .form-input-minimal {
+            @apply w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-md text-on-surface font-body-md text-body-md transition-colors duration-200 outline-none focus:border-primary focus:ring-1 focus:ring-primary;
+        }
+        .form-label-minimal {
+            @apply block mb-xs text-on-surface-variant font-label-md text-label-md;
+        }
+        /* Hide scrollbar for cleaner look if needed */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c8c4d5;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-surface min-h-screen text-on-surface antialiased font-body-md text-body-md selection:bg-surface-variant selection:text-primary">
+<!-- Suppressed Main Navigation (TopNavBar, SideNavBar, BottomNavBar) due to Transactional Intent -->
+<!-- Minimal Checkout Header -->
+<header class="bg-surface-container-lowest border-b border-outline-variant py-md px-gutter lg:px-xl flex justify-between items-center shadow-[0_1px_2px_rgba(30,41,59,0.02)] sticky top-0 z-50">
+<a aria-label="Return to homepage" class="font-headline-md text-headline-md tracking-tight text-primary flex items-center gap-sm hover:opacity-80 transition-opacity" href="#">
+            LUXE
+        </a>
+<div class="flex items-center gap-xs text-on-surface-variant font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span>Secure Checkout</span>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-gutter lg:px-xl py-lg lg:py-xl">
+<!-- Header / Back to Cart -->
+<div class="mb-lg flex items-center">
+<a class="flex items-center gap-xs text-on-surface-variant hover:text-primary transition-colors font-button-text text-button-text" href="#">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                Back to Cart
+            </a>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl relative items-start">
+<!-- LEFT COLUMN: Information (Shipping & Payment) -->
+<div class="lg:col-span-7 xl:col-span-8 flex flex-col gap-lg">
+<!-- Progress Indicator -->
+<nav aria-label="Progress" class="mb-sm hidden sm:block">
+<ol class="flex items-center" role="list">
+<li class="relative pr-8 sm:pr-20">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="h-0.5 w-full bg-primary"></div>
+</div>
+<a class="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary hover:bg-primary-fixed-variant" href="#">
+<span class="material-symbols-outlined text-on-primary text-[16px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</a>
+</li>
+<li class="relative pr-8 sm:pr-20">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="h-0.5 w-full bg-outline-variant"></div>
+</div>
+<a aria-current="step" class="relative flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-lowest border-2 border-primary" href="#">
+<span class="h-2.5 w-2.5 rounded-full bg-primary"></span>
+</a>
+</li>
+<li class="relative">
+<a class="group relative flex h-8 w-8 items-center justify-center rounded-full bg-surface-container-lowest border-2 border-outline-variant" href="#">
+<span class="h-2.5 w-2.5 rounded-full bg-transparent"></span>
+</a>
+</li>
+</ol>
+<div class="flex items-center justify-between mt-sm text-on-surface-variant font-label-md text-label-md w-full max-w-[280px]">
+<span class="text-primary font-semibold">Shipping</span>
+<span class="text-primary font-semibold pr-4">Payment</span>
+<span>Review</span>
+</div>
+</nav>
+<!-- Shipping Information Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_4px_rgba(30,41,59,0.05)] p-lg lg:p-xl border border-outline-variant/30">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Shipping Information</h2>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="md:col-span-2">
+<label class="form-label-minimal" for="email">Email Address</label>
+<input class="form-input-minimal" id="email" name="email" required="" type="email" value="alex.j@example.com"/>
+</div>
+<div>
+<label class="form-label-minimal" for="firstName">First Name</label>
+<input class="form-input-minimal" id="firstName" name="firstName" required="" type="text" value="Alex"/>
+</div>
+<div>
+<label class="form-label-minimal" for="lastName">Last Name</label>
+<input class="form-input-minimal" id="lastName" name="lastName" required="" type="text" value="Johnson"/>
+</div>
+<div class="md:col-span-2">
+<label class="form-label-minimal" for="address">Address</label>
+<input class="form-input-minimal" id="address" name="address" required="" type="text" value="123 Minimalist Way, Suite 400"/>
+</div>
+<div class="md:col-span-2 grid grid-cols-3 gap-md">
+<div class="col-span-3 sm:col-span-1">
+<label class="form-label-minimal" for="city">City</label>
+<input class="form-input-minimal" id="city" name="city" required="" type="text" value="San Francisco"/>
+</div>
+<div class="col-span-3 sm:col-span-1">
+<label class="form-label-minimal" for="state">State/Province</label>
+<select class="form-input-minimal bg-surface-container-lowest" id="state" name="state">
+<option selected="" value="CA">California</option>
+<option value="NY">New York</option>
+</select>
+</div>
+<div class="col-span-3 sm:col-span-1">
+<label class="form-label-minimal" for="zip">ZIP/Postal Code</label>
+<input class="form-input-minimal" id="zip" name="zip" required="" type="text" value="94105"/>
+</div>
+</div>
+</form>
+</section>
+<!-- Payment Information Card -->
+<section class="bg-surface-container-lowest rounded-xl shadow-[0_2px_4px_rgba(30,41,59,0.05)] p-lg lg:p-xl border border-outline-variant/30">
+<div class="flex items-center justify-between mb-lg">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Payment Method</h2>
+<div class="flex gap-xs text-outline">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+</div>
+<!-- Payment Options -->
+<div class="space-y-sm">
+<!-- Credit Card (Selected) -->
+<div class="border-2 border-primary rounded-lg overflow-hidden bg-surface-container-low/30">
+<label class="flex items-center p-md cursor-pointer border-b border-outline-variant/50">
+<input checked="" class="h-4 w-4 text-primary border-outline-variant focus:ring-primary rounded-full" name="payment_method" type="radio" value="card"/>
+<span class="ml-sm font-button-text text-button-text text-on-surface">Credit / Debit Card</span>
+<div class="ml-auto flex gap-xs">
+<!-- Decorative icons for card types -->
+<span class="material-symbols-outlined text-on-surface-variant">credit_card</span>
+</div>
+</label>
+<!-- Card Input Form -->
+<div class="p-md bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="md:col-span-2 relative">
+<label class="form-label-minimal" for="cardNumber">Card Number</label>
+<input class="form-input-minimal pr-10" id="cardNumber" name="cardNumber" placeholder="0000 0000 0000 0000" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-md top-[38px] text-outline">credit_card</span>
+</div>
+<div>
+<label class="form-label-minimal" for="expiry">Expiry Date</label>
+<input class="form-input-minimal" id="expiry" name="expiry" placeholder="MM/YY" required="" type="text"/>
+</div>
+<div class="relative">
+<label class="form-label-minimal" for="cvv">CVV</label>
+<input class="form-input-minimal pr-10" id="cvv" name="cvv" placeholder="123" required="" type="text"/>
+<span class="material-symbols-outlined absolute right-md top-[38px] text-outline text-[18px]">help</span>
+</div>
+<div class="md:col-span-2 mt-xs">
+<label class="flex items-center gap-sm cursor-pointer group">
+<input class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4 bg-surface-container-lowest" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface transition-colors">Save payment information for future purchases</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- PayPal (Unselected) -->
+<label class="flex items-center p-md cursor-pointer border border-outline-variant rounded-lg hover:bg-surface-container-low/50 transition-colors bg-surface-container-lowest">
+<input class="h-4 w-4 text-primary border-outline-variant focus:ring-primary rounded-full" name="payment_method" type="radio" value="paypal"/>
+<span class="ml-sm font-button-text text-button-text text-on-surface">PayPal</span>
+<span class="material-symbols-outlined ml-auto text-on-surface-variant">account_balance_wallet</span>
+</label>
+<!-- Google Pay (Unselected) -->
+<label class="flex items-center p-md cursor-pointer border border-outline-variant rounded-lg hover:bg-surface-container-low/50 transition-colors bg-surface-container-lowest">
+<input class="h-4 w-4 text-primary border-outline-variant focus:ring-primary rounded-full" name="payment_method" type="radio" value="gpay"/>
+<span class="ml-sm font-button-text text-button-text text-on-surface">Google Pay</span>
+<span class="material-symbols-outlined ml-auto text-on-surface-variant">contactless</span>
+</label>
+</div>
+</section>
+<!-- Action Area (Mobile Order Total + Button) -->
+<div class="mt-sm flex flex-col gap-md">
+<button class="w-full bg-primary-container text-on-primary-container py-md px-lg rounded-xl font-button-text text-button-text text-[16px] shadow-[0_10px_15px_-3px_rgba(30,41,59,0.1)] hover:opacity-90 hover:scale-[0.99] active:scale-[0.98] transition-all duration-200 flex justify-center items-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lock</span>
+                        Complete Purchase
+                    </button>
+<p class="text-center font-label-md text-label-md text-on-surface-variant flex justify-center items-center gap-xs">
+                        By completing your purchase you agree to our 
+                        <a class="underline hover:text-primary" href="#">Terms of Service</a>.
+                    </p>
+</div>
+</div>
+<!-- RIGHT COLUMN: Order Summary -->
+<div class="lg:col-span-5 xl:col-span-4 relative">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_2px_4px_rgba(30,41,59,0.05)] border border-outline-variant/30 sticky top-24 overflow-hidden">
+<div class="p-lg border-b border-outline-variant/50 bg-surface-container-low/20">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Order Summary</h2>
+</div>
+<!-- Itemized List -->
+<div class="p-lg flex flex-col gap-lg border-b border-outline-variant/50">
+<!-- Item 1 (Required Image) -->
+<div class="flex gap-md">
+<div class="w-20 h-[106px] rounded-lg overflow-hidden bg-surface-variant flex-shrink-0 border border-outline-variant/20 relative">
+<img alt="Minimalist Oversized Shirt" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuv_wDHO-j03g496tlcdgsX0gzkfTCIeX2aO5Wj138Jh7GbOhOMbbieOSV-bIKdNDwKG9bzfjLNkdg7sDnjRmdYHgHo9WcCu6BIMIM8gt5qLgzO9mTGfFbmzz2Dxh3jHkHQ0f6mBo6KSa4SasXdTfQVe9i8IrdLgHSBkvOj8RqS9Qo-be_YPuu_6l-nFelBHfpFBWNNSokmGkqZnKutVHVjZuseGesi0oZvOurR_vT6s2L1EW9w-QpkZb4"/>
+<span class="absolute -top-2 -right-2 bg-on-surface text-surface h-6 w-6 flex items-center justify-center rounded-full font-label-md text-[11px] font-bold ring-2 ring-surface-container-lowest z-10">1</span>
+</div>
+<div class="flex flex-col flex-grow justify-center">
+<h3 class="font-button-text text-button-text text-on-surface leading-tight">Minimalist Oversized Shirt</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mt-xs">Color: Stone / Size: M</p>
+<p class="font-button-text text-button-text text-primary mt-auto">$120.00</p>
+</div>
+</div>
+<!-- Item 2 (Placeholder) -->
+<div class="flex gap-md">
+<div class="w-20 h-[106px] rounded-lg overflow-hidden bg-surface-variant flex-shrink-0 border border-outline-variant/20 relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-end, minimalist e-commerce product photograph featuring a pair of tailored, wide-leg linen trousers in a soft beige or 'oatmeal' hue. The trousers are styled flat or elegantly draped on a pristine white surface, bathed in bright, soft, natural studio lighting that casts subtle, diffused shadows. The visual aesthetic strictly adheres to modern corporate minimalism, conveying premium quality, refined texture, and an airy, sophisticated lightness suitable for a luxury fashion brand's clean, light-mode checkout interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPV8LYiouHDc-yE5lvC7TqHXAadBBoIVr-A3WGFz_22Jm6zVfYVhobbwIaR59a3GQ09VfaQi1-cx09NGtISbL-N66f6kYr0mVX1GtIATVS3ZzHQdIAH19VPn3P4GfMeCjnR-pX2zUC145AbBYXS1iGMZhXaeNNljbXriJ9j4OQFuCx1U9yD-4HPmeNyA_nXDZKJc44d7HuWDyOGzKyvs-cqVZRhHHr0Yw6oZ6njF1SzMgFRxQPH6vy')"></div>
+<span class="absolute -top-2 -right-2 bg-on-surface text-surface h-6 w-6 flex items-center justify-center rounded-full font-label-md text-[11px] font-bold ring-2 ring-surface-container-lowest z-10">1</span>
+</div>
+<div class="flex flex-col flex-grow justify-center">
+<h3 class="font-button-text text-button-text text-on-surface leading-tight">Tailored Linen Trousers</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mt-xs">Color: Oatmeal / Size: 32</p>
+<p class="font-button-text text-button-text text-primary mt-auto">$145.00</p>
+</div>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="p-lg border-b border-outline-variant/50">
+<div class="flex gap-sm">
+<input class="form-input-minimal flex-grow py-sm px-md rounded-lg" placeholder="Gift card or discount code" type="text"/>
+<button class="bg-surface-variant text-on-surface-variant font-button-text text-button-text px-md rounded-lg hover:bg-outline-variant/50 transition-colors border border-outline-variant/50">
+                                Apply
+                            </button>
+</div>
+</div>
+<!-- Calculation Totals -->
+<div class="p-lg flex flex-col gap-sm">
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span class="text-on-surface font-medium">$265.00</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-button-text text-button-text">Free</span>
+</div>
+<div class="flex justify-between font-body-md text-body-md text-on-surface-variant">
+<span>Estimated Tax</span>
+<span class="text-on-surface font-medium">$22.53</span>
+</div>
+<div class="border-t border-outline-variant/50 mt-sm pt-sm flex justify-between items-end">
+<span class="font-headline-sm text-headline-sm text-on-surface">Total</span>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface-variant mr-xs">USD</span>
+<span class="font-headline-md text-headline-md text-primary">$287.53</span>
+</div>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="p-md bg-surface-container-low flex flex-col sm:flex-row justify-center items-center gap-md border-t border-outline-variant/30 text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span>256-bit SSL Secure</span>
+</div>
+<div class="hidden sm:block w-px h-4 bg-outline-variant"></div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]">assignment_return</span>
+<span>30-Day Returns</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

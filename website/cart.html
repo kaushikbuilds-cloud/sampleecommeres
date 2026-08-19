@@ -1,0 +1,352 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Your Cart - Indigo Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-secondary-fixed": "#002109",
+                        "surface-dim": "#cfdaf2",
+                        "tertiary-container": "#603b00",
+                        "secondary-container": "#7cf994",
+                        "on-background": "#111c2d",
+                        "outline-variant": "#c8c4d5",
+                        "on-primary-fixed": "#0f0069",
+                        "tertiary": "#422700",
+                        "on-surface": "#111c2d",
+                        "on-primary-container": "#a9a7ff",
+                        "secondary-fixed-dim": "#62df7d",
+                        "surface-bright": "#f9f9ff",
+                        "outline": "#777584",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#544fc0",
+                        "secondary": "#006e2d",
+                        "surface-container-low": "#f0f3ff",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9ff",
+                        "primary-fixed": "#e2dfff",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-primary-fixed-variant": "#3b35a7",
+                        "background": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#7ffc97",
+                        "surface-container-high": "#dee8ff",
+                        "primary-container": "#3730a3",
+                        "inverse-surface": "#263143",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005320",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "surface-variant": "#d8e3fb",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#f49d09",
+                        "on-secondary-container": "#007230",
+                        "inverse-primary": "#c3c0ff",
+                        "on-surface-variant": "#464553",
+                        "primary": "#1f108e",
+                        "surface-container": "#e7eeff",
+                        "on-tertiary-fixed": "#2a1700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "button-text": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { display: flex; flex-direction: column; min-height: 100vh; }
+        main { flex: 1; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased">
+<header class="bg-surface dark:bg-surface-container-lowest fixed top-0 w-full z-50 border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 w-full max-w-7xl mx-auto">
+<a href="index.html" class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed-dim">
+                INDIGO RELIABILITY
+            </a>
+<nav class="hidden md:flex items-center gap-8 font-body-lg text-body-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer active:opacity-80" href="shop.html">Shop All</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer active:opacity-80" href="shop.html?filter=new-arrivals">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer active:opacity-80" href="shop.html?filter=best-sellers">Best Sellers</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200 cursor-pointer active:opacity-80" href="shop.html?filter=collections">Collections</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 flex items-center justify-center p-2">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 flex items-center justify-center p-2">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+<a href="cart.html" class="text-primary bg-surface-container-low p-2 rounded-full hover:bg-surface-container-high transition-colors duration-200 flex items-center justify-center relative">
+<span class="material-symbols-outlined" data-icon="shopping_bag" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+</a>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-8 pt-32 pb-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Cart Items -->
+<section class="lg:col-span-7 xl:col-span-8 flex flex-col gap-8">
+<header class="flex justify-between items-end border-b border-outline-variant pb-4">
+<h1 class="font-display-lg text-display-lg text-on-surface text-primary">Your Cart</h1>
+<span class="font-body-md text-body-md text-on-surface-variant" id="item-count">0 items</span>
+</header>
+<div id="undo-bar" class="hidden items-center justify-between gap-4 bg-inverse-surface text-inverse-on-surface px-5 py-3 rounded-lg">
+<span id="undo-text" class="font-body-md text-body-md"></span>
+<button id="undo-btn" class="font-button-text text-button-text text-primary-fixed-dim hover:underline">Undo</button>
+</div>
+<div class="flex flex-col gap-6" id="cart-list">
+<!-- populated by script -->
+</div>
+<div id="empty-cart" class="hidden flex-col items-center justify-center text-center gap-4 py-16 bg-surface-container-lowest rounded-xl border border-outline-variant">
+<span class="material-symbols-outlined text-5xl text-on-surface-variant">shopping_bag</span>
+<p class="font-headline-sm text-headline-sm text-on-surface">Your cart is empty</p>
+<a href="shop.html" class="text-primary font-button-text text-button-text hover:underline">Continue Shopping</a>
+</div>
+</section>
+<!-- Right Column: Order Summary (Sticky) -->
+<section class="lg:col-span-5 xl:col-span-4 relative">
+<div class="sticky top-32 bg-surface-container-lowest p-8 rounded-xl shadow-[0px_10px_15px_-3px_rgba(30,41,59,0.1)] border border-outline-variant flex flex-col gap-6">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-outline-variant pb-4">Order Summary</h2>
+<div class="flex flex-col gap-4 font-body-md text-body-md">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="">Subtotal</span>
+<span class="text-on-surface font-medium" id="summary-subtotal">$0.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="">Shipping</span>
+<span class="text-secondary font-medium">Free</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="">Estimated Tax</span>
+<span class="text-on-surface font-medium" id="summary-tax">$0.00</span>
+</div>
+</div>
+<div class="border-t border-outline-variant pt-4 flex justify-between items-end">
+<span class="font-headline-sm text-headline-sm text-on-surface">Total</span>
+<span class="font-display-lg-mobile text-display-lg-mobile tracking-tight text-primary-container" id="summary-total">$0.00</span>
+</div>
+<a href="checkout.html" id="checkout-btn" class="w-full text-on-secondary py-4 px-6 rounded-lg font-button-text text-button-text transition-all duration-300 flex justify-center items-center gap-2 mt-4 shadow-sm hover:shadow-md transform hover:-translate-y-0.5 active:translate-y-0 bg-primary-container hover:bg-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lock</span>
+                        Proceed to Checkout
+                    </a>
+<div class="mt-2 flex flex-col items-center gap-4 border-t border-outline-variant pt-6">
+<div class="flex items-center gap-2 text-primary bg-surface-container-low px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span class="font-label-md text-label-md font-semibold">Secure 256-bit SSL Checkout</span>
+</div>
+<div class="flex items-center justify-center gap-6 text-outline opacity-70">
+<span class="material-symbols-outlined text-[32px]" title="Visa">credit_card</span>
+<span class="material-symbols-outlined text-[32px]" title="Mastercard">account_balance_wallet</span>
+<span class="material-symbols-outlined text-[32px]" title="PayPal">payments</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface border-t border-outline-variant w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-8 py-12 w-full max-w-7xl mx-auto">
+<div class="flex flex-col gap-4">
+<span class="font-headline-sm text-headline-sm font-black text-primary dark:text-primary-fixed">INDIGO RELIABILITY</span>
+<p class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface opacity-80">
+                    © 2024 Indigo Reliability. Designed for Professional Competence.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap justify-end gap-x-12 gap-y-4">
+<nav class="flex flex-col gap-3 font-body-md text-body-md">
+<a class="text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="about.html">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="shop.html?filter=new-arrivals">New Arrivals</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="contact.html">Shipping Policy</a>
+</nav>
+<nav class="flex flex-col gap-3 font-body-md text-body-md">
+<a class="text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="contact.html">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:underline hover:text-primary dark:hover:text-primary-fixed transition-all duration-300" href="contact.html">Contact Support</a>
+</nav>
+</div>
+</div>
+</footer>
+
+<script src="assets/products.js"></script>
+<script src="assets/cart.js"></script>
+<script>
+    function money(n) { return "$" + n.toFixed(2); }
+
+    function variantLabel(item) {
+      if (!item.variant) return "";
+      var parts = [];
+      if (item.variant.size) parts.push("Size " + item.variant.size);
+      if (item.variant.color) parts.push(item.variant.color);
+      return parts.length ? parts.join(", ") : "";
+    }
+
+    var lastRemoved = null;
+    var undoTimer = null;
+
+    function renderCart() {
+      var cart = getCart();
+      var listEl = document.getElementById("cart-list");
+      var emptyEl = document.getElementById("empty-cart");
+      var checkoutBtn = document.getElementById("checkout-btn");
+      listEl.innerHTML = "";
+
+      document.getElementById("item-count").textContent = getCartCount() + " item" + (getCartCount() === 1 ? "" : "s");
+
+      if (cart.length === 0) {
+        listEl.classList.add("hidden");
+        emptyEl.classList.remove("hidden");
+        emptyEl.classList.add("flex");
+        checkoutBtn.classList.add("pointer-events-none", "opacity-50");
+      } else {
+        listEl.classList.remove("hidden");
+        emptyEl.classList.add("hidden");
+        emptyEl.classList.remove("flex");
+        checkoutBtn.classList.remove("pointer-events-none", "opacity-50");
+
+        cart.forEach(function (item, idx) {
+          var lineTotal = item.price * item.qty;
+          var vLabel = variantLabel(item);
+          var row = document.createElement("div");
+          row.className = "flex flex-col sm:flex-row gap-6 p-6 bg-surface-container-lowest rounded-xl shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-outline-variant items-start sm:items-center";
+          row.innerHTML =
+            '<div class="w-full sm:w-32 h-32 shrink-0 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center border border-outline-variant">' +
+              '<img alt="' + item.name + '" class="object-cover w-full h-full" src="' + item.image + '">' +
+            '</div>' +
+            '<div class="flex-1 flex flex-col gap-2">' +
+              '<div class="flex justify-between items-start gap-4">' +
+                '<div>' +
+                  '<h2 class="font-headline-sm text-headline-sm text-on-surface">' + item.name + (vLabel ? ' <span class="font-body-md text-body-md text-on-surface-variant font-normal">— ' + vLabel + '</span>' : '') + '</h2>' +
+                '</div>' +
+                '<span class="font-headline-md text-headline-md shrink-0 text-primary-container">' + money(lineTotal) + '</span>' +
+              '</div>' +
+              '<div class="flex flex-wrap items-center justify-between gap-4 mt-4">' +
+                '<div class="flex items-center border border-outline-variant rounded-DEFAULT overflow-hidden">' +
+                  '<button data-idx="' + idx + '" class="qty-minus w-9 h-9 flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Decrease quantity">&minus;</button>' +
+                  '<span class="w-10 text-center font-body-md text-body-md">' + item.qty + '</span>' +
+                  '<button data-idx="' + idx + '" class="qty-plus w-9 h-9 flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Increase quantity">+</button>' +
+                '</div>' +
+                '<button data-idx="' + idx + '" aria-label="Remove item" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-2 flex items-center gap-1 group">' +
+                  '<span class="material-symbols-outlined text-[20px]">delete</span>' +
+                  '<span class="font-label-md text-label-md hidden sm:inline">Remove</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>';
+          listEl.appendChild(row);
+        });
+
+        listEl.querySelectorAll(".qty-minus").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var item = getCart()[Number(btn.getAttribute("data-idx"))];
+            if (!item) return;
+            if (item.qty <= 1) return;
+            updateCartItemQty(item.id, item.qty - 1, item.variant);
+            renderCart();
+          });
+        });
+        listEl.querySelectorAll(".qty-plus").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var item = getCart()[Number(btn.getAttribute("data-idx"))];
+            if (!item) return;
+            updateCartItemQty(item.id, item.qty + 1, item.variant);
+            renderCart();
+          });
+        });
+        listEl.querySelectorAll(".remove-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var item = getCart()[Number(btn.getAttribute("data-idx"))];
+            if (!item) return;
+            if (!window.confirm('Remove "' + item.name + '" from your cart?')) return;
+            lastRemoved = item;
+            removeFromCart(item.id, item.variant);
+            renderCart();
+            showUndo(item.name);
+          });
+        });
+      }
+
+      var subtotal = getCartTotal();
+      var tax = subtotal * 0.0825;
+      var total = subtotal + tax;
+      document.getElementById("summary-subtotal").textContent = money(subtotal);
+      document.getElementById("summary-tax").textContent = money(tax);
+      document.getElementById("summary-total").textContent = money(total);
+    }
+
+    function showUndo(name) {
+      var bar = document.getElementById("undo-bar");
+      if (!bar) return;
+      document.getElementById("undo-text").textContent = 'Removed "' + name + '".';
+      bar.classList.remove("hidden");
+      bar.classList.add("flex");
+      clearTimeout(undoTimer);
+      undoTimer = setTimeout(function () {
+        bar.classList.add("hidden");
+        bar.classList.remove("flex");
+        lastRemoved = null;
+      }, 6000);
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+      renderCart();
+      var undoBtn = document.getElementById("undo-btn");
+      if (undoBtn) {
+        undoBtn.addEventListener("click", function () {
+          if (lastRemoved) {
+            addToCart(lastRemoved.id, lastRemoved.name, lastRemoved.price, lastRemoved.image, lastRemoved.qty, lastRemoved.variant);
+            lastRemoved = null;
+            renderCart();
+          }
+          document.getElementById("undo-bar").classList.add("hidden");
+          document.getElementById("undo-bar").classList.remove("flex");
+        });
+      }
+    });
+</script>
+</body></html>

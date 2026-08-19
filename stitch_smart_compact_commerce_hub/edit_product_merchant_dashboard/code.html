@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Product - Indigo Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#62df7d",
+                    "primary-container": "#3730a3",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "surface-container-highest": "#d8e3fb",
+                    "outline-variant": "#c8c4d5",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "surface-tint": "#544fc0",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#7ffc97",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#2a1700",
+                    "secondary-container": "#7cf994",
+                    "surface-bright": "#f9f9ff",
+                    "outline": "#777584",
+                    "tertiary-fixed": "#ffddb8",
+                    "primary-fixed": "#e2dfff",
+                    "primary": "#1f108e",
+                    "surface-container-high": "#dee8ff",
+                    "surface-variant": "#d8e3fb",
+                    "surface-container-low": "#f0f3ff",
+                    "tertiary": "#422700",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#3b35a7",
+                    "on-surface-variant": "#464553",
+                    "on-error-container": "#93000a",
+                    "on-background": "#111c2d",
+                    "primary-fixed-dim": "#c3c0ff",
+                    "on-surface": "#111c2d",
+                    "tertiary-container": "#603b00",
+                    "surface": "#f9f9ff",
+                    "inverse-primary": "#c3c0ff",
+                    "on-secondary-container": "#007230",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#a9a7ff",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#f49d09",
+                    "on-secondary-fixed": "#002109",
+                    "surface-dim": "#cfdaf2",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#006e2d",
+                    "on-primary-fixed": "#0f0069",
+                    "background": "#f9f9ff",
+                    "inverse-surface": "#263143",
+                    "on-secondary-fixed-variant": "#005320",
+                    "inverse-on-surface": "#ecf1ff",
+                    "surface-container": "#e7eeff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "base": "4px",
+                    "gutter": "16px",
+                    "xs": "4px",
+                    "md": "16px",
+                    "margin-mobile": "16px",
+                    "xl": "32px",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "display-lg-mobile": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "button-text": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "display-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface shadow-sm sticky top-0 z-50 w-full transition-all">
+<div class="flex justify-between items-center w-full px-lg py-sm max-w-full mx-auto">
+<div class="flex items-center gap-lg">
+<a class="font-display-lg text-display-lg text-primary hover:opacity-80 transition-opacity" href="#">Indigo Reliability</a>
+<div class="hidden md:flex gap-lg ml-xl h-full items-center">
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors py-sm cursor-pointer hover:bg-surface-container-low active:scale-95 duration-150 ease-in-out px-sm rounded-lg" href="#">Dashboard</a>
+<a class="font-body-lg text-body-lg text-primary border-b-2 border-primary pb-1 font-bold py-sm cursor-pointer hover:bg-surface-container-low active:scale-95 duration-150 ease-in-out px-sm" href="#">Inventory</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors py-sm cursor-pointer hover:bg-surface-container-low active:scale-95 duration-150 ease-in-out px-sm rounded-lg" href="#">Outreach</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors py-sm cursor-pointer hover:bg-surface-container-low active:scale-95 duration-150 ease-in-out px-sm rounded-lg" href="#">Settings</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-full transition-all active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary-container">
+<span class="material-symbols-outlined">search</span>
+</button>
+<div class="hidden md:flex items-center gap-sm border-l border-outline-variant pl-md ml-sm">
+<button class="p-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-full transition-all active:scale-95 focus:outline-none">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-full transition-all active:scale-95 focus:outline-none">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary hover:bg-surface-container-low rounded-full transition-all active:scale-95 focus:outline-none">
+<span class="material-symbols-outlined">logout</span>
+</button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-sm text-on-surface-variant hover:bg-surface-container-low rounded-lg transition-all focus:outline-none">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-margin-mobile md:px-lg py-xl flex flex-col gap-lg md:gap-xl">
+<!-- Header Section -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-md border-b border-outline-variant pb-md">
+<div class="flex flex-col gap-sm">
+<a class="text-primary hover:underline font-label-md text-label-md flex items-center gap-xs w-fit mb-xs" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+                    Back to Inventory
+                </a>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface">Edit Product</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Update details for "Minimalist Oversized Shirt". Ensure information is accurate before saving.</p>
+</div>
+<div class="flex items-center gap-sm mt-sm md:mt-0">
+<span class="inline-flex items-center px-sm py-xs rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-outline-variant">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim mr-xs"></span>
+                    Active Listing
+                 </span>
+</div>
+</header>
+<!-- Form Layout (Bento-ish Grid) -->
+<form class="grid grid-cols-1 lg:grid-cols-3 gap-lg">
+<!-- Left Column: Core Details (2/3 width on LG) -->
+<div class="lg:col-span-2 flex flex-col gap-lg">
+<!-- General Info Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md md:p-lg shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-surface-container-high flex flex-col gap-md transition-shadow hover:shadow-[0px_10px_15px_-3px_rgba(30,41,59,0.1)]">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-high pb-sm">General Information</h2>
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-title">Product Title</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-md py-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors placeholder:text-outline" id="product-title" name="product-title" type="text" value="Minimalist Oversized Shirt"/>
+</div>
+<div class="flex flex-col gap-base mt-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-desc">Description</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-md py-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-y" id="product-desc" name="product-desc" rows="5">Crafted from premium, breathable linen, this oversized shirt offers an effortlessly relaxed silhouette. Perfect for layering or wearing on its own during warmer days. Features a subtle drop shoulder and a clean, button-down front for a minimalist aesthetic.</textarea>
+</div>
+</section>
+<!-- Media Gallery Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md md:p-lg shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-surface-container-high flex flex-col gap-md transition-shadow hover:shadow-[0px_10px_15px_-3px_rgba(30,41,59,0.1)]">
+<div class="flex justify-between items-center border-b border-surface-container-high pb-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Media Gallery</h2>
+<button class="text-primary font-button-text text-button-text hover:bg-surface-container-low px-sm py-xs rounded transition-colors flex items-center gap-xs" type="button">
+<span class="material-symbols-outlined text-[18px]">upload</span> Upload New
+                        </button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-md">
+<!-- Main Image -->
+<div class="col-span-2 md:col-span-2 row-span-2 relative group rounded-lg overflow-hidden border border-outline-variant aspect-square bg-surface-container-low">
+<img alt="Main Product Image" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A high-quality, studio-lit photograph of a minimalist, oversized linen shirt in a soft neutral beige tone, displayed cleanly on an invisible mannequin. The lighting is soft and natural, emphasizing the texture of the linen fabric against a pure white background. The image evokes a modern, premium, and calm corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEb5vlIkQbuvz0YMZEybi-OOolAaspl0vDw4INwD9DT1vMnABzaFJqTsb0T-MYHs5xtF5o9kPKwo1CA9d8zuPq49qOkVF5sqFOrmQ4O4OO_OZKy2kM4-_VsuGQuP77JhRQZN66vPow3gNRMAW1DqjIDMzW_ra_a43putk3xUmWiNtRh5GnCNwrgodOWlVGGDGW8f9ezq0OxKthE6gzzFCeGoSFjRmIinExJ1M7DY-GemUc2CyOLFUC"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-sm">
+<button class="bg-surface-container-lowest text-on-surface p-sm rounded-full shadow-sm hover:text-primary transition-colors" title="Change Image" type="button">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="bg-error text-on-error p-sm rounded-full shadow-sm hover:bg-on-error-container transition-colors" title="Remove Image" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<span class="absolute top-sm left-sm bg-surface-container-lowest/90 backdrop-blur text-on-surface font-label-md text-label-md px-xs py-1 rounded shadow-sm text-[10px] uppercase tracking-wider">Primary</span>
+</div>
+<!-- Thumbnail 1 -->
+<div class="relative group rounded-lg overflow-hidden border border-outline-variant aspect-square bg-surface-container-low">
+<img alt="Detail Image 1" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="A close-up macro detail shot of premium beige linen fabric from an oversized shirt, focusing on the texture of the weave and a single, high-quality, matte-finish button. The lighting highlights the natural fibers. The overall mood is sophisticated, detail-oriented, and modern minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeRNcXJUnu_mFcD2pEYmilh8ywgUmAx_dgfliIjiFGDNHlkRCTvXXzaz5dOdaCIrojNdcghYWeHvquLq9yykSXnTJBeL9Kt-Q9bRk0oAswS3wmKIuOqlZ2FGi4ObSYugZNS52x0RoyNnWe5rHeY-b1IleZH30vcWW0Pi53zlN3vTu_K1TRuEQ-CSDecBo2nGl9xLjSXgPw6Qk-gVgK6V1D3_OCL16T0Y8BNCych48ksubmmu3wxuTL"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-sm">
+<button class="bg-error text-on-error p-xs rounded-full shadow-sm hover:bg-on-error-container transition-colors" title="Remove Image" type="button">
+<span class="material-symbols-outlined text-[16px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Thumbnail 2 (Empty Dropzone) -->
+<div class="relative rounded-lg overflow-hidden border-2 border-dashed border-outline-variant aspect-square bg-surface-bright flex flex-col items-center justify-center text-outline hover:border-primary hover:text-primary hover:bg-surface-container-low transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-[32px] mb-xs group-hover:-translate-y-1 transition-transform">add_photo_alternate</span>
+<span class="font-label-md text-label-md">Add Image</span>
+<input aria-label="Upload Image" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" type="file"/>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Sidebar (Pricing, Stock, Actions) -->
+<div class="flex flex-col gap-lg">
+<!-- Pricing & Inventory Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md md:p-lg shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-surface-container-high flex flex-col gap-md transition-shadow hover:shadow-[0px_10px_15px_-3px_rgba(30,41,59,0.1)]">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-high pb-sm">Pricing &amp; Inventory</h2>
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-price">Price (USD)</label>
+<div class="relative">
+<span class="absolute left-md top-1/2 -translate-y-1/2 text-outline-variant font-body-md">$</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg pl-xl pr-md py-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="product-price" name="product-price" step="0.01" type="number" value="85.00"/>
+</div>
+</div>
+<div class="flex flex-col gap-base mt-sm">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-stock">Current Stock</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-md py-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors" id="product-stock" name="product-stock" type="number" value="12"/>
+</div>
+</div>
+<div class="flex items-center justify-between mt-sm p-sm bg-surface-container-low rounded-lg border border-surface-container-high">
+<span class="font-label-md text-label-md text-on-surface-variant">Status</span>
+<select class="bg-transparent font-body-md text-body-md text-primary font-medium focus:outline-none cursor-pointer border-none p-0 pr-xl">
+<option selected="" value="active">Active</option>
+<option value="draft">Draft</option>
+<option value="archived">Archived</option>
+</select>
+</div>
+</section>
+<!-- Actions Card -->
+<section class="bg-surface-container-lowest rounded-xl p-md md:p-lg shadow-[0px_2px_4px_rgba(30,41,59,0.05)] border border-surface-container-high flex flex-col gap-md transition-shadow hover:shadow-[0px_10px_15px_-3px_rgba(30,41,59,0.1)]">
+<h2 class="font-headline-sm text-headline-sm text-on-surface border-b border-surface-container-high pb-sm">Actions</h2>
+<div class="flex flex-col gap-md pt-xs">
+<button class="w-full bg-secondary text-on-secondary font-button-text text-button-text py-sm px-md rounded-lg shadow-sm hover:bg-on-secondary-container transition-colors active:scale-95 flex items-center justify-center gap-sm" type="submit">
+<span class="material-symbols-outlined text-[20px]">save</span>
+                            Update Product
+                         </button>
+<button class="w-full bg-surface-container-lowest text-primary border border-primary font-button-text text-button-text py-sm px-md rounded-lg shadow-sm hover:bg-surface-container-low transition-colors active:scale-95" type="button">
+                            Discard Changes
+                         </button>
+</div>
+<div class="border-t border-error-container mt-sm pt-md">
+<button class="w-full bg-error-container text-on-error-container font-button-text text-button-text py-sm px-md rounded-lg shadow-sm hover:bg-[#ffb4ab] transition-colors active:scale-95 flex items-center justify-center gap-sm group" type="button">
+<span class="material-symbols-outlined text-[20px] group-hover:text-error transition-colors">delete_forever</span>
+                            Delete Product
+                         </button>
+<p class="font-label-md text-label-md text-outline mt-sm text-center">This action cannot be undone.</p>
+</div>
+</section>
+</div>
+</form>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low mt-auto w-full transition-colors">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-lg py-md mt-auto max-w-7xl mx-auto border-t border-outline-variant">
+<div class="font-headline-sm text-headline-sm text-primary mb-md md:mb-0">
+                Indigo Reliability
+            </div>
+<div class="flex flex-wrap justify-center gap-md mb-md md:mb-0">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Support</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary underline transition-all cursor-pointer" href="#">Contact</a>
+</div>
+<div class="font-label-md text-label-md text-on-surface-variant text-center md:text-right">
+                © 2024 Indigo Reliability. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

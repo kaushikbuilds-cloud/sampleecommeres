@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title id="page-title">Product - Indigo Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-secondary-fixed": "#002109",
+                        "surface-dim": "#cfdaf2",
+                        "tertiary-container": "#603b00",
+                        "secondary-container": "#7cf994",
+                        "on-background": "#111c2d",
+                        "outline-variant": "#c8c4d5",
+                        "on-primary-fixed": "#0f0069",
+                        "tertiary": "#422700",
+                        "on-surface": "#111c2d",
+                        "on-primary-container": "#a9a7ff",
+                        "secondary-fixed-dim": "#62df7d",
+                        "surface-bright": "#f9f9ff",
+                        "outline": "#777584",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#544fc0",
+                        "secondary": "#006e2d",
+                        "surface-container-low": "#f0f3ff",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9ff",
+                        "primary-fixed": "#e2dfff",
+                        "inverse-on-surface": "#ecf1ff",
+                        "on-primary-fixed-variant": "#3b35a7",
+                        "background": "#f9f9ff",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#7ffc97",
+                        "surface-container-high": "#dee8ff",
+                        "primary-container": "#3730a3",
+                        "inverse-surface": "#263143",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005320",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "surface-variant": "#d8e3fb",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#f49d09",
+                        "on-secondary-container": "#007230",
+                        "inverse-primary": "#c3c0ff",
+                        "on-surface-variant": "#464553",
+                        "primary": "#1f108e",
+                        "surface-container": "#e7eeff",
+                        "on-tertiary-fixed": "#2a1700"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "margin-mobile": "16px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "button-text": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "button-text": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "display-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["28px", { "lineHeight": "34px", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        #toast {
+            transition: opacity .3s ease, transform .3s ease;
+        }
+        .swatch.selected { outline: 2px solid #1f108e; outline-offset: 2px; }
+        .size-btn.selected { border-color: #1f108e; border-width: 2px; background-color: #e2dfff; color: #1f108e; font-weight: 600; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<nav class="bg-surface border-b border-outline-variant shadow-sm fixed top-0 w-full z-50 transition-all duration-300">
+<div class="flex justify-between items-center px-4 md:px-8 py-4 w-full max-w-7xl mx-auto">
+<a class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary" href="index.html">INDIGO RELIABILITY</a>
+<div class="hidden md:flex space-x-8">
+<a class="font-body-lg text-body-lg text-primary font-bold border-b-2 border-primary pb-1 cursor-pointer hover:text-primary transition-colors duration-200" href="shop.html">Shop All</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" href="shop.html?filter=new-arrivals">New Arrivals</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" href="shop.html?filter=best-sellers">Best Sellers</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-200" href="shop.html?filter=collections">Collections</a>
+</div>
+<div class="flex items-center space-x-4 md:space-x-6">
+<a aria-label="Shopping Bag" href="cart.html" class="text-on-surface-variant hover:text-primary transition-colors duration-200 relative">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[104px] pb-xl px-4 md:px-8 max-w-7xl mx-auto w-full">
+<nav class="flex items-center text-label-md font-label-md text-on-surface-variant mb-lg flex-wrap">
+<a class="hover:text-primary transition-colors" href="index.html">Home</a>
+<span class="mx-2 material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="shop.html">Shop</a>
+<span class="mx-2 material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#" id="product-category-crumb">Category</a>
+<span class="mx-2 material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-surface" id="product-breadcrumb">Product</span>
+</nav>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl mb-xl">
+<!-- Product Image Gallery -->
+<div class="flex flex-col gap-sm">
+<div class="w-full aspect-[3/4] bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm relative group">
+<img id="product-image" alt="Product" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" src=""/>
+</div>
+</div>
+<!-- Product Info & Actions -->
+<div class="flex flex-col py-md">
+<span id="product-category-tag" class="font-label-md text-label-md uppercase tracking-wider text-primary mb-2"></span>
+<h1 id="product-name" class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-xs">Loading…</h1>
+<div class="flex items-center justify-between mb-lg">
+<span id="product-price" class="font-headline-md text-headline-md text-primary">$0.00</span>
+<div class="flex items-center gap-xs text-secondary" id="product-stars">
+<span id="product-reviews" class="font-label-md text-label-md text-on-surface-variant ml-xs">(0 Reviews)</span>
+</div>
+</div>
+<p id="product-desc" class="font-body-lg text-body-lg text-on-surface-variant mb-xl leading-relaxed">Loading product details…</p>
+<hr class="border-outline-variant mb-xl"/>
+<div class="mb-lg">
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-button-text text-button-text text-on-surface">Color</h3>
+<span class="font-body-md text-body-md text-on-surface-variant" id="selected-color">—</span>
+</div>
+<div class="flex gap-md flex-wrap" id="color-options"></div>
+</div>
+<div class="mb-xl">
+<div class="flex justify-between items-center mb-sm">
+<h3 class="font-button-text text-button-text text-on-surface">Size</h3>
+<span class="font-label-md text-label-md text-on-surface-variant" id="selected-size">—</span>
+</div>
+<div class="grid grid-cols-4 sm:grid-cols-5 gap-md" id="size-options"></div>
+</div>
+<!-- Quantity -->
+<div class="mb-lg flex items-center gap-md">
+<h3 class="font-button-text text-button-text text-on-surface">Quantity</h3>
+<div class="flex items-center border border-outline-variant rounded-DEFAULT overflow-hidden">
+<button id="qty-minus" class="w-9 h-9 flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Decrease quantity">−</button>
+<span id="qty-value" class="w-10 text-center font-body-md text-body-md">1</span>
+<button id="qty-plus" class="w-9 h-9 flex items-center justify-center hover:bg-surface-container-high transition-colors" aria-label="Increase quantity">+</button>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col sm:flex-row gap-md mb-lg">
+<button id="add-to-cart-btn" class="flex-1 bg-secondary text-on-secondary py-md rounded font-button-text text-button-text hover:bg-[#005a24] transition-colors shadow-md flex justify-center items-center gap-sm">
+<span>Add to Cart</span>
+</button>
+<button id="buy-now-btn" class="flex-1 bg-primary text-on-primary py-md rounded font-button-text text-button-text hover:bg-primary-container transition-colors shadow-md flex justify-center items-center gap-sm">
+<span>Buy Now</span>
+</button>
+</div>
+<p id="cart-confirm" class="font-label-md text-label-md text-secondary mb-lg hidden">Added to cart!</p>
+<!-- Trust Badges -->
+<div class="grid grid-cols-2 gap-md mt-lg border-t border-outline-variant pt-lg">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">local_shipping</span>
+<div>
+<p class="font-button-text text-button-text text-on-surface">Free Shipping</p>
+<p class="font-label-md text-label-md text-on-surface-variant">On orders over $150</p>
+</div>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">replay</span>
+<div>
+<p class="font-button-text text-button-text text-on-surface">30-Day Returns</p>
+<p class="font-label-md text-label-md text-on-surface-variant">Smooth &amp; reliable process</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Full Detail Sections -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg mb-xl border-t border-outline-variant pt-xl">
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-lg p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 flex items-center gap-2"><span class="material-symbols-outlined text-primary">checkroom</span>Materials &amp; Care</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Premium materials selected for durability and comfort. Machine wash cold, tumble dry low, or follow the garment care label for best longevity.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-lg p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 flex items-center gap-2"><span class="material-symbols-outlined text-primary">straighten</span>Fit &amp; Sizing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Designed true to size with a modern, reliable fit. If you're between sizes, we recommend sizing up for a more relaxed silhouette.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-lg p-6">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-3 flex items-center gap-2"><span class="material-symbols-outlined text-primary">eco</span>Sustainability</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sourced from responsibly managed suppliers, with an emphasis on reducing waste and improving material traceability across our supply chain.</p>
+</div>
+</div>
+<!-- Related Products -->
+<section class="border-t border-outline-variant pt-xl">
+<h2 class="font-headline-md text-headline-md text-on-background mb-lg">You Might Also Like</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6" id="related-grid"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-4 md:px-8 py-12 w-full max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col items-start">
+<span class="font-headline-sm text-headline-sm font-black text-primary mb-md">INDIGO RELIABILITY</span>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Designed for Professional Competence.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2026 Indigo Reliability.</p>
+</div>
+<div class="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8 w-full">
+<div class="flex flex-col space-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline hover:text-primary transition-all duration-300" href="about.html">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline hover:text-primary transition-all duration-300" href="shop.html?filter=new-arrivals">New Arrivals</a>
+</div>
+<div class="flex flex-col space-y-4">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline hover:text-primary transition-all duration-300" href="contact.html">Shipping Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline hover:text-primary transition-all duration-300" href="contact.html">Privacy Policy</a>
+</div>
+<div class="flex flex-col space-y-4 col-span-2 md:col-span-1">
+<a class="font-body-md text-body-md text-on-surface-variant hover:underline hover:text-primary transition-all duration-300" href="contact.html">Contact Support</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Toast -->
+<div id="toast" class="fixed bottom-6 right-6 z-[60] bg-primary text-on-primary px-6 py-3 rounded-lg shadow-lg opacity-0 translate-y-4 pointer-events-none font-button-text text-button-text max-w-[calc(100vw-3rem)]">Added to cart</div>
+
+<script src="assets/products.js"></script>
+<script src="assets/cart.js"></script>
+<script>
+    function getParam(name) {
+      return new URLSearchParams(window.location.search).get(name);
+    }
+
+    var selectedColor = null;
+    var selectedSize = null;
+    var qty = 1;
+
+    function money(n) { return "$" + n.toFixed(2); }
+
+    function showToast(msg) {
+      var toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      setTimeout(function () {
+        toast.classList.add("opacity-0", "translate-y-4");
+      }, 1800);
+    }
+
+    function renderRelated(id) {
+      var related = getRelatedProducts(id, 4);
+      document.getElementById("related-grid").innerHTML = related.map(function (p) {
+        return (
+          '<a href="product.html?id=' + p.id + '" class="bg-surface-container-lowest rounded-lg overflow-hidden group cursor-pointer border border-outline-variant/30 hover:shadow-md transition-all duration-300 flex flex-col">' +
+            '<div class="relative w-full pt-[100%] bg-surface-variant overflow-hidden">' +
+              '<img alt="' + p.name + '" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="' + p.image + '">' +
+            '</div>' +
+            '<div class="p-3 md:p-4">' +
+              '<h4 class="font-headline-sm text-[14px] md:text-headline-sm text-on-background line-clamp-1 mb-1">' + p.name + '</h4>' +
+              '<span class="font-headline-sm text-headline-sm text-primary text-[14px] md:text-base">' + money(p.price) + '</span>' +
+            '</div>' +
+          '</a>'
+        );
+      }).join("");
+    }
+
+    function renderProduct() {
+      var id = getParam("id") || "1";
+      var p = getProductById(id) || getAllProducts()[0];
+      id = p.id;
+
+      document.getElementById("page-title").textContent = p.name + " - Indigo Reliability";
+      document.getElementById("product-name").textContent = p.name;
+      document.getElementById("product-price").textContent = money(p.price);
+      document.getElementById("product-image").src = p.image;
+      document.getElementById("product-image").alt = p.name;
+      document.getElementById("product-desc").textContent = p.description;
+      document.getElementById("product-breadcrumb").textContent = p.name;
+      document.getElementById("product-category-tag").textContent = p.category;
+      var catCrumb = document.getElementById("product-category-crumb");
+      catCrumb.textContent = p.category;
+      catCrumb.href = "shop.html?category=" + encodeURIComponent(p.category);
+      document.getElementById("product-reviews").textContent = "(" + p.reviewCount + " Reviews)";
+
+      var starsWrap = document.getElementById("product-stars");
+      var full = Math.round(p.rating);
+      var starsHtml = "";
+      for (var i = 1; i <= 5; i++) {
+        starsHtml += '<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: \'FILL\' ' + (i <= full ? 1 : 0) + ';">star</span>';
+      }
+      starsWrap.insertAdjacentHTML("afterbegin", starsHtml);
+
+      // Colors
+      selectedColor = p.colors[0].name;
+      var colorWrap = document.getElementById("color-options");
+      colorWrap.innerHTML = p.colors.map(function (c) {
+        return '<button type="button" data-color="' + c.name + '" aria-label="' + c.name + '" class="swatch w-10 h-10 rounded-full border border-outline-variant outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 transition-all" style="background-color:' + c.hex + ';"></button>';
+      }).join("");
+      document.getElementById("selected-color").textContent = selectedColor;
+
+      function refreshColorSelection() {
+        colorWrap.querySelectorAll(".swatch").forEach(function (btn) {
+          btn.classList.toggle("selected", btn.getAttribute("data-color") === selectedColor);
+        });
+        document.getElementById("selected-color").textContent = selectedColor;
+      }
+      refreshColorSelection();
+      colorWrap.querySelectorAll(".swatch").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectedColor = btn.getAttribute("data-color");
+          refreshColorSelection();
+        });
+      });
+
+      // Sizes
+      selectedSize = p.sizes[Math.min(2, p.sizes.length - 1)];
+      var sizeWrap = document.getElementById("size-options");
+      sizeWrap.innerHTML = p.sizes.map(function (s) {
+        return '<button type="button" data-size="' + s + '" class="size-btn py-sm border border-outline-variant rounded font-body-md text-body-md text-on-surface hover:border-primary transition-colors focus:ring-2 focus:ring-primary focus:outline-none">' + s + '</button>';
+      }).join("");
+      function refreshSizeSelection() {
+        sizeWrap.querySelectorAll(".size-btn").forEach(function (btn) {
+          btn.classList.toggle("selected", btn.getAttribute("data-size") === selectedSize);
+        });
+        document.getElementById("selected-size").textContent = selectedSize;
+      }
+      refreshSizeSelection();
+      sizeWrap.querySelectorAll(".size-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectedSize = btn.getAttribute("data-size");
+          refreshSizeSelection();
+        });
+      });
+
+      // Quantity
+      function refreshQty() { document.getElementById("qty-value").textContent = qty; }
+      document.getElementById("qty-minus").addEventListener("click", function () {
+        qty = Math.max(1, qty - 1);
+        refreshQty();
+      });
+      document.getElementById("qty-plus").addEventListener("click", function () {
+        qty = Math.min(99, qty + 1);
+        refreshQty();
+      });
+
+      function currentVariant() {
+        return { size: selectedSize, color: selectedColor };
+      }
+
+      document.getElementById("add-to-cart-btn").addEventListener("click", function () {
+        addToCart(id, p.name, p.price, p.image, qty, currentVariant());
+        var confirmEl = document.getElementById("cart-confirm");
+        confirmEl.classList.remove("hidden");
+        showToast("Added \"" + p.name + "\" (" + selectedSize + ", " + selectedColor + ") to cart");
+      });
+
+      document.getElementById("buy-now-btn").addEventListener("click", function () {
+        addToCart(id, p.name, p.price, p.image, qty, currentVariant());
+        window.location.href = "cart.html";
+      });
+
+      renderRelated(id);
+    }
+
+    document.addEventListener("DOMContentLoaded", renderProduct);
+</script>
+</body></html>

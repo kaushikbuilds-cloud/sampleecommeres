@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add New Product - Indigo Reliability</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "secondary-fixed-dim": "#62df7d",
+                            "primary-container": "#3730a3",
+                            "on-tertiary": "#ffffff",
+                            "tertiary-fixed-dim": "#ffb95f",
+                            "surface-container-highest": "#d8e3fb",
+                            "outline-variant": "#c8c4d5",
+                            "on-tertiary-fixed-variant": "#653e00",
+                            "surface-tint": "#544fc0",
+                            "error-container": "#ffdad6",
+                            "secondary-fixed": "#7ffc97",
+                            "on-secondary": "#ffffff",
+                            "on-tertiary-fixed": "#2a1700",
+                            "secondary-container": "#7cf994",
+                            "surface-bright": "#f9f9ff",
+                            "outline": "#777584",
+                            "tertiary-fixed": "#ffddb8",
+                            "primary-fixed": "#e2dfff",
+                            "primary": "#1f108e",
+                            "surface-container-high": "#dee8ff",
+                            "surface-variant": "#d8e3fb",
+                            "surface-container-low": "#f0f3ff",
+                            "tertiary": "#422700",
+                            "on-error": "#ffffff",
+                            "on-primary-fixed-variant": "#3b35a7",
+                            "on-surface-variant": "#464553",
+                            "on-error-container": "#93000a",
+                            "on-background": "#111c2d",
+                            "primary-fixed-dim": "#c3c0ff",
+                            "on-surface": "#111c2d",
+                            "tertiary-container": "#603b00",
+                            "surface": "#f9f9ff",
+                            "inverse-primary": "#c3c0ff",
+                            "on-secondary-container": "#007230",
+                            "error": "#ba1a1a",
+                            "on-primary-container": "#a9a7ff",
+                            "on-primary": "#ffffff",
+                            "on-tertiary-container": "#f49d09",
+                            "on-secondary-fixed": "#002109",
+                            "surface-dim": "#cfdaf2",
+                            "surface-container-lowest": "#ffffff",
+                            "secondary": "#006e2d",
+                            "on-primary-fixed": "#0f0069",
+                            "background": "#f9f9ff",
+                            "inverse-surface": "#263143",
+                            "on-secondary-fixed-variant": "#005320",
+                            "inverse-on-surface": "#ecf1ff",
+                            "surface-container": "#e7eeff"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "sm": "8px",
+                            "base": "4px",
+                            "gutter": "16px",
+                            "xs": "4px",
+                            "md": "16px",
+                            "margin-mobile": "16px",
+                            "xl": "32px",
+                            "lg": "24px"
+                    },
+                    "fontFamily": {
+                            "headline-md": [
+                                    "Inter"
+                            ],
+                            "body-md": [
+                                    "Inter"
+                            ],
+                            "display-lg": [
+                                    "Inter"
+                            ],
+                            "display-lg-mobile": [
+                                    "Inter"
+                            ],
+                            "body-lg": [
+                                    "Inter"
+                            ],
+                            "button-text": [
+                                    "Inter"
+                            ],
+                            "headline-sm": [
+                                    "Inter"
+                            ],
+                            "label-md": [
+                                    "Inter"
+                            ]
+                    },
+                    "fontSize": {
+                            "headline-md": [
+                                    "24px",
+                                    {
+                                            "lineHeight": "32px",
+                                            "letterSpacing": "-0.01em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "body-md": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "40px",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "display-lg-mobile": [
+                                    "28px",
+                                    {
+                                            "lineHeight": "34px",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "24px",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "button-text": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "20px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "headline-sm": [
+                                    "20px",
+                                    {
+                                            "lineHeight": "28px",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-md": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "16px",
+                                            "letterSpacing": "0.01em",
+                                            "fontWeight": "500"
+                                    }
+                            ]
+                    }
+            },
+                },
+            }
+    </script>
+<style>
+        .custom-shadow { box-shadow: 0px 2px 4px rgba(30, 41, 59, 0.05); }
+        .input-focus-ring:focus-within { border-color: #1f108e; box-shadow: 0 0 0 1px #1f108e; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface shadow-sm docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-lg py-sm max-w-full mx-auto">
+<div class="font-display-lg text-display-lg font-bold text-primary">Indigo Reliability</div>
+<nav class="hidden md:flex space-x-lg">
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low px-sm py-xs rounded-DEFAULT" href="#">Dashboard</a>
+<a class="font-body-lg text-body-lg text-primary border-b-2 border-primary pb-1 font-bold" href="#">Inventory</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low px-sm py-xs rounded-DEFAULT" href="#">Outreach</a>
+<a class="font-body-lg text-body-lg text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low px-sm py-xs rounded-DEFAULT" href="#">Settings</a>
+</nav>
+<div class="flex items-center space-x-md text-primary">
+<span class="material-symbols-outlined cursor-pointer hover:bg-surface-container-low p-sm rounded-full transition-all active:scale-95 duration-150 ease-in-out" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-surface-container-low p-sm rounded-full transition-all active:scale-95 duration-150 ease-in-out" data-icon="account_circle">account_circle</span>
+<span class="material-symbols-outlined cursor-pointer hover:bg-surface-container-low p-sm rounded-full transition-all active:scale-95 duration-150 ease-in-out" data-icon="logout">logout</span>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow container mx-auto px-margin-mobile md:px-lg py-xl max-w-4xl">
+<div class="mb-lg flex justify-between items-center">
+<div>
+<h1 class="font-headline-md text-headline-md text-on-background">Add New Product</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">Fill in the details to add a new item to your inventory.</p>
+</div>
+<div class="hidden md:flex gap-sm">
+<button class="px-md py-sm rounded-DEFAULT border border-primary text-primary font-button-text text-button-text hover:bg-surface-container-lowest transition-colors">Cancel</button>
+<button class="px-md py-sm rounded-DEFAULT bg-secondary text-on-secondary font-button-text text-button-text hover:bg-secondary-fixed-dim transition-colors custom-shadow">Save Product</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Form Area (2 cols) -->
+<div class="md:col-span-2 space-y-lg">
+<!-- Basic Information Card -->
+<section class="bg-surface-container-lowest rounded-lg p-lg custom-shadow">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md">Basic Information</h2>
+<div class="space-y-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-title">Product Title</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-center px-sm py-sm transition-all duration-200">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none" id="product-title" placeholder="e.g. Premium Widget X" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="product-description">Description</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-start px-sm py-sm transition-all duration-200">
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none resize-y" id="product-description" placeholder="Describe the product features and benefits..." rows="4"></textarea>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing & Inventory (Bento style 2 cols within) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-lg">
+<!-- Pricing Card -->
+<section class="bg-surface-container-lowest rounded-lg p-lg custom-shadow">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline" data-icon="payments">payments</span>
+                            Pricing
+                        </h2>
+<div class="space-y-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="base-price">Base Price</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-center px-sm py-sm transition-all duration-200">
+<span class="text-outline-variant mr-xs">$</span>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none" id="base-price" placeholder="0.00" type="number"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="sale-price">Sale Price (Optional)</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-center px-sm py-sm transition-all duration-200">
+<span class="text-outline-variant mr-xs">$</span>
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none" id="sale-price" placeholder="0.00" type="number"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Inventory Card -->
+<section class="bg-surface-container-lowest rounded-lg p-lg custom-shadow">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md flex items-center gap-xs">
+<span class="material-symbols-outlined text-outline" data-icon="inventory_2">inventory_2</span>
+                            Inventory
+                        </h2>
+<div class="space-y-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="sku">SKU (Stock Keeping Unit)</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-center px-sm py-sm transition-all duration-200">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none" id="sku" placeholder="PRD-001" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="stock">Stock Quantity</label>
+<div class="border border-outline-variant rounded-DEFAULT bg-surface-container-lowest input-focus-ring flex items-center px-sm py-sm transition-all duration-200">
+<input class="w-full bg-transparent border-none focus:ring-0 p-0 font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none" id="stock" max="50" placeholder="0" type="number"/>
+</div>
+<span class="font-label-md text-label-md text-outline">Max limit: 50 units per item.</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Media Sidebar (1 col) -->
+<div class="space-y-lg">
+<section class="bg-surface-container-lowest rounded-lg p-lg custom-shadow flex flex-col h-full">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-md">Media</h2>
+<div class="flex-grow border-2 border-dashed border-outline-variant rounded-lg flex flex-col items-center justify-center p-lg text-center bg-surface-container-low hover:bg-surface-container-high transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-display-lg text-outline mb-sm group-hover:text-primary transition-colors" data-icon="add_photo_alternate">add_photo_alternate</span>
+<p class="font-body-md text-body-md text-on-surface font-medium">Click to upload or drag &amp; drop</p>
+<p class="font-label-md text-label-md text-outline mt-xs">SVG, PNG, JPG or GIF (max. 800x400px)</p>
+</div>
+<div class="mt-md grid grid-cols-3 gap-sm">
+<!-- Placeholders -->
+<div class="aspect-square bg-surface-container-high rounded-DEFAULT border border-outline-variant flex items-center justify-center relative group">
+<img class="w-full h-full object-cover rounded-DEFAULT opacity-50" data-alt="A clean, minimalist product placeholder image showing a greyed out box icon on a light slate background, conveying a modern corporate e-commerce aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAScmPrRwIntcxrmN8fK7AK6zG5r21-PYH0mGt0TPUNgHy58gc_zh_qVbwrocj7tWJ1s1WDYuhbwyTvezTaqESPXqGHI5RWrFqHNPZyaKK5UQ96qzmX5mbfs4BAqxoENEDvXnLTvmnxbHjTfADiU7wpqZMUEHZO_6TIlWFEUvL-cHGDWK1iNqsQzk1QlF9p1d6vrvfVYBElOFnZ-K_ZNJa7RHrwIi5dQERcBM9fKxvPn4CbI2DRdm1"/>
+<button class="absolute top-xs right-xs bg-error text-on-error rounded-full p-xs opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px]" data-icon="close" style="font-variation-settings: 'FILL' 1;">close</span>
+</button>
+</div>
+<div class="aspect-square bg-surface-container-high rounded-DEFAULT border border-dashed border-outline-variant flex items-center justify-center text-outline">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Mobile Actions Sticky Bottom -->
+<div class="mt-lg md:hidden flex gap-sm fixed bottom-0 left-0 w-full p-margin-mobile bg-surface-container-lowest border-t border-outline-variant z-40">
+<button class="flex-1 px-md py-sm rounded-DEFAULT border border-primary text-primary font-button-text text-button-text">Cancel</button>
+<button class="flex-1 px-md py-sm rounded-DEFAULT bg-secondary text-on-secondary font-button-text text-button-text custom-shadow">Save</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-lg py-md max-w-4xl mx-auto">
+<div class="font-headline-sm text-headline-sm text-primary mb-sm md:mb-0">Indigo Reliability</div>
+<div class="font-label-md text-label-md text-on-surface-variant flex gap-md">
+<a class="hover:text-primary underline transition-all cursor-pointer" href="#">Privacy Policy</a>
+<a class="hover:text-primary underline transition-all cursor-pointer" href="#">Terms of Service</a>
+<a class="hover:text-primary underline transition-all cursor-pointer" href="#">Support</a>
+<a class="hover:text-primary underline transition-all cursor-pointer" href="#">Contact</a>
+</div>
+<div class="font-label-md text-label-md text-on-surface-variant mt-sm md:mt-0">
+                © 2024 Indigo Reliability. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>
